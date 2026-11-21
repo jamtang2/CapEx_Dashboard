@@ -701,6 +701,14 @@
       "invest_amount_mn": 27500,
       "ratio_to_revenue_pct": 3.4,
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261022800252"
+    },
+    {
+      "corp_name": "엑시온그룹",
+      "id": "00426068__20261119900668",
+      "purpose": "종속회사 신규 사업 목적에 따른 생산시설 확보",
+      "invest_amount_mn": 400,
+      "ratio_to_revenue_pct": 1.7,
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261119900668"
     }
   ],
   "2025-08": [
@@ -887,6 +895,14 @@
       "invest_amount_mn": 97182,
       "ratio_to_revenue_pct": 26.1,
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110900420"
+    },
+    {
+      "corp_name": "LX홀딩스",
+      "id": "01562589__orphan__20261116801946",
+      "purpose": "PMMA 생산설비 증설을 통한 미래 성장동력 확보",
+      "invest_amount_mn": 51000,
+      "ratio_to_revenue_pct": 123.5,
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116801946"
     }
   ],
   "2026-08": [
@@ -1285,14 +1301,6 @@
       "invest_amount_mn": 41728,
       "ratio_to_revenue_pct": 23.7,
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20251226900325"
-    },
-    {
-      "corp_name": "에이펙스인텍",
-      "id": "00832700__orphan__20260202601274",
-      "purpose": "신규사업 및 기존사업 증설을 위한 공장 신축",
-      "invest_amount_mn": 6743,
-      "ratio_to_revenue_pct": null,
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260202601274"
     }
   ],
   "2025-11": [
