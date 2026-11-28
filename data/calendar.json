@@ -687,6 +687,14 @@
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261102800544"
     },
     {
+      "corp_name": "태광산업",
+      "id": "00153393__orphan__20260520800525",
+      "purpose": "5G 통신용 광케이블 보강재 및 전기차 초고성능 타이어용 아라미드 수요 증가에 따른 증설",
+      "invest_amount_mn": 145000,
+      "ratio_to_revenue_pct": 7.9,
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126800663"
+    },
+    {
       "corp_name": "APS이노베이션",
       "id": "00445160__20260619900403",
       "purpose": "이차전지 장비 생산 능력 확대 및 중장기 성장기반 확보",
@@ -708,7 +716,7 @@
       "purpose": "종속회사 신규 사업 목적에 따른 생산시설 확보",
       "invest_amount_mn": 400,
       "ratio_to_revenue_pct": 1.7,
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261119900668"
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127900196"
     }
   ],
   "2025-08": [
@@ -817,14 +825,6 @@
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250812800437"
     },
     {
-      "corp_name": "바이넥스",
-      "id": "00216027__20250922900023",
-      "purpose": "Production Capacity 확장",
-      "invest_amount_mn": 55730,
-      "ratio_to_revenue_pct": 42.9,
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250922900023"
-    },
-    {
       "corp_name": "유유제약",
       "id": "00144818__20251118800272",
       "purpose": "공장증축 및 생산설비 증설",
@@ -857,22 +857,6 @@
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260930800894"
     },
     {
-      "corp_name": "태광산업",
-      "id": "00153393__orphan__20260520800525",
-      "purpose": "5G 통신용 광케이블 보강재 및 전기차 초고성능 타이어용 아라미드 수요 증가에 따른 증설",
-      "invest_amount_mn": 145000,
-      "ratio_to_revenue_pct": 7.9,
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260930800215"
-    },
-    {
-      "corp_name": "하림지주",
-      "id": "00148364__orphan__20260626901383",
-      "purpose": "생산라인 증설",
-      "invest_amount_mn": 40313,
-      "ratio_to_revenue_pct": 0.3,
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260930900940"
-    },
-    {
       "corp_name": "해성산업",
       "id": "00219361__20260918900538",
       "purpose": "생산 인프라 확대 및 중장기 사업 성장기반 마련을 위한 수도권 생산거점 확보",
@@ -903,6 +887,14 @@
       "invest_amount_mn": 51000,
       "ratio_to_revenue_pct": 123.5,
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116801946"
+    },
+    {
+      "corp_name": "덕산테코피아",
+      "id": "01021666__orphan__20261126900301",
+      "purpose": "의약품 중간체 사업확장에 따른 GMP 공장 신축",
+      "invest_amount_mn": 26000,
+      "ratio_to_revenue_pct": 23.2,
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126900301"
     }
   ],
   "2026-08": [
@@ -1039,6 +1031,14 @@
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260619900871"
     },
     {
+      "corp_name": "하림지주",
+      "id": "00148364__orphan__20260626901383",
+      "purpose": "생산라인 증설",
+      "invest_amount_mn": 40313,
+      "ratio_to_revenue_pct": 0.3,
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126900724"
+    },
+    {
       "corp_name": "까뮤이앤씨",
       "id": "00129420__20260916800164",
       "purpose": "PC(프리캐스트 콘크리트) 제품 생산능력 확충",
@@ -1093,6 +1093,56 @@
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20251031900496"
     }
   ],
+  "2027-05": [
+    {
+      "corp_name": "바이넥스",
+      "id": "00216027__20250922900023",
+      "purpose": "Production Capacity 확장",
+      "invest_amount_mn": 74817,
+      "ratio_to_revenue_pct": 44.4,
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126900502"
+    },
+    {
+      "corp_name": "태광산업",
+      "id": "00153393__orphan__20260520800534",
+      "purpose": "청화소다 증설을 통한 사업경쟁력 강화",
+      "invest_amount_mn": 150000,
+      "ratio_to_revenue_pct": 8.2,
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260520800534"
+    },
+    {
+      "corp_name": "네패스아크",
+      "id": "01368354__20260526900286",
+      "purpose": "TEST 시장 대응을 위한 생산능력 추가 확보",
+      "invest_amount_mn": 66700,
+      "ratio_to_revenue_pct": 58.5,
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260526900286"
+    },
+    {
+      "corp_name": "대웅",
+      "id": "00111810__orphan__20260630801612",
+      "purpose": "Neurotoxin 시장의 치료제 부문 진출을 통한 사업이익 극대화 및 생산능력 확보",
+      "invest_amount_mn": 101360,
+      "ratio_to_revenue_pct": 4.9,
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260630801612"
+    },
+    {
+      "corp_name": "대웅제약",
+      "id": "00427483__orphan__20260630801610",
+      "purpose": "Neurotoxin 시장의 치료제 부문 진출을 통한 사업이익 극대화 및 생산능력 확보",
+      "invest_amount_mn": 101360,
+      "ratio_to_revenue_pct": 6.5,
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260630801610"
+    },
+    {
+      "corp_name": "제닉스로보틱스",
+      "id": "01293485__20261111900530",
+      "purpose": "생산능력 확대 및 생산시설 확충을 통한 사업 경쟁력 강화",
+      "invest_amount_mn": 5080,
+      "ratio_to_revenue_pct": 22.4,
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111900530"
+    }
+  ],
   "2028-03": [
     {
       "corp_name": "금호타이어",
@@ -1109,6 +1159,14 @@
       "invest_amount_mn": 109000,
       "ratio_to_revenue_pct": 7.6,
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260226800083"
+    },
+    {
+      "corp_name": "삼양케이씨아이",
+      "id": "00265041__20261123900423",
+      "purpose": "생산능력 확충",
+      "invest_amount_mn": 17500,
+      "ratio_to_revenue_pct": 15.0,
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123900423"
     }
   ],
   "2026-10": [
@@ -1151,14 +1209,6 @@
       "invest_amount_mn": 2000,
       "ratio_to_revenue_pct": 0.1,
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260430800967"
-    },
-    {
-      "corp_name": "이비테크",
-      "id": "01116344__orphan__20260609600485",
-      "purpose": "추후 증설 필요에 따른 사전 부지 확보",
-      "invest_amount_mn": 4591,
-      "ratio_to_revenue_pct": null,
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260930601192"
     }
   ],
   "2032-12": [
@@ -1477,6 +1527,14 @@
       "invest_amount_mn": 79000,
       "ratio_to_revenue_pct": 27.4,
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260205900810"
+    },
+    {
+      "corp_name": "메카로",
+      "id": "00652007__20261127900770",
+      "purpose": "반도체 시장수요 증가에 대응하기 위한 신규 생산, 물류 시설 확충",
+      "invest_amount_mn": 6510,
+      "ratio_to_revenue_pct": 6.9,
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127900770"
     }
   ],
   "2026-06": [
@@ -1793,48 +1851,6 @@
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260430800617"
     }
   ],
-  "2027-05": [
-    {
-      "corp_name": "태광산업",
-      "id": "00153393__orphan__20260520800534",
-      "purpose": "청화소다 증설을 통한 사업경쟁력 강화",
-      "invest_amount_mn": 150000,
-      "ratio_to_revenue_pct": 8.2,
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260520800534"
-    },
-    {
-      "corp_name": "네패스아크",
-      "id": "01368354__20260526900286",
-      "purpose": "TEST 시장 대응을 위한 생산능력 추가 확보",
-      "invest_amount_mn": 66700,
-      "ratio_to_revenue_pct": 58.5,
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260526900286"
-    },
-    {
-      "corp_name": "대웅",
-      "id": "00111810__orphan__20260630801612",
-      "purpose": "Neurotoxin 시장의 치료제 부문 진출을 통한 사업이익 극대화 및 생산능력 확보",
-      "invest_amount_mn": 101360,
-      "ratio_to_revenue_pct": 4.9,
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260630801612"
-    },
-    {
-      "corp_name": "대웅제약",
-      "id": "00427483__orphan__20260630801610",
-      "purpose": "Neurotoxin 시장의 치료제 부문 진출을 통한 사업이익 극대화 및 생산능력 확보",
-      "invest_amount_mn": 101360,
-      "ratio_to_revenue_pct": 6.5,
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260630801610"
-    },
-    {
-      "corp_name": "제닉스로보틱스",
-      "id": "01293485__20261111900530",
-      "purpose": "생산능력 확대 및 생산시설 확충을 통한 사업 경쟁력 강화",
-      "invest_amount_mn": 5080,
-      "ratio_to_revenue_pct": 22.4,
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111900530"
-    }
-  ],
   "2028-01": [
     {
       "corp_name": "한국콜마",
@@ -2049,6 +2065,16 @@
       "invest_amount_mn": 51895,
       "ratio_to_revenue_pct": 18.2,
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261015800822"
+    }
+  ],
+  "2030-11": [
+    {
+      "corp_name": "월덱스",
+      "id": "00580065__20261124900697",
+      "purpose": "글로벌 반도체 기업들의 투자(CAPEX) 확대에 따라 부품시장의 중장기 공급 증가 가능성이 제기되고 있습니다. 당사는 시장 수요 및 업황 변화를 면밀히 모니터링하면서 신규 부지 확보를 추진하고, 이를 통해 생산능력을 점진적으로 확대함으로써 중장기 사업 경쟁력을 제고해 나갈 계획입니다.",
+      "invest_amount_mn": 3504,
+      "ratio_to_revenue_pct": 1.2,
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124900697"
     }
   ]
 }
