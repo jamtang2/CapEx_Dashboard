@@ -473,6 +473,14 @@
       "invest_amount_mn": 64860,
       "ratio_to_revenue_pct": 6.8,
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261026800112"
+    },
+    {
+      "corp_name": "한미반도체",
+      "id": "00161383__orphan__20261130800418",
+      "purpose": "차세대 프리미엄 HBM 생산에 대응하기 위해 최신식 하이브리드 본더 전용 공장 건축 HBM 하이브리드 본더 전용 공장 신축",
+      "invest_amount_mn": 28480,
+      "ratio_to_revenue_pct": 4.9,
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800418"
     }
   ],
   "2027-12": [
@@ -555,6 +563,22 @@
       "invest_amount_mn": 22000,
       "ratio_to_revenue_pct": 5.2,
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260427900189"
+    },
+    {
+      "corp_name": "AK홀딩스",
+      "id": "00125080__orphan__20260430801230",
+      "purpose": "아라미드 섬유 핵심원료 TPC 국내 최초 양산을 통한 신규사업 전개",
+      "invest_amount_mn": 96742,
+      "ratio_to_revenue_pct": 3.0,
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800635"
+    },
+    {
+      "corp_name": "애경케미칼",
+      "id": "00936787__orphan__20260430801175",
+      "purpose": "아라미드 섬유 핵심원료 TPC 국내 최초 양산을 통한 신규사업 전개",
+      "invest_amount_mn": 96742,
+      "ratio_to_revenue_pct": 6.7,
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800620"
     },
     {
       "corp_name": "대덕",
@@ -716,7 +740,7 @@
       "purpose": "종속회사 신규 사업 목적에 따른 생산시설 확보",
       "invest_amount_mn": 400,
       "ratio_to_revenue_pct": 1.7,
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127900196"
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202900542"
     }
   ],
   "2025-08": [
@@ -812,17 +836,17 @@
       "corp_name": "해성산업",
       "id": "00219361__orphan__20250812900452",
       "purpose": "사업장 공간효율 증대 및 생산설비 증설을 통한 매출 확대기반 확보",
-      "invest_amount_mn": 252500,
-      "ratio_to_revenue_pct": 11.4,
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250812900452"
+      "invest_amount_mn": 252313,
+      "ratio_to_revenue_pct": 11.2,
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130900797"
     },
     {
       "corp_name": "해성디에스",
       "id": "01032413__orphan__20250812800437",
       "purpose": "사업장 공간효율 증대 및 생산설비 증설을 통한 매출 확대기반 확보",
-      "invest_amount_mn": 252500,
-      "ratio_to_revenue_pct": 41.9,
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250812800437"
+      "invest_amount_mn": 252313,
+      "ratio_to_revenue_pct": 38.6,
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800747"
     },
     {
       "corp_name": "유유제약",
@@ -839,22 +863,6 @@
       "invest_amount_mn": 4950,
       "ratio_to_revenue_pct": 4.8,
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260407900741"
-    },
-    {
-      "corp_name": "AK홀딩스",
-      "id": "00125080__orphan__20260430801230",
-      "purpose": "아라미드 섬유 핵심원료 TPC 국내 최초 양산을 통한 신규사업 전개",
-      "invest_amount_mn": 96742,
-      "ratio_to_revenue_pct": 3.0,
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260930800922"
-    },
-    {
-      "corp_name": "애경케미칼",
-      "id": "00936787__orphan__20260430801175",
-      "purpose": "아라미드 섬유 핵심원료 TPC 국내 최초 양산을 통한 신규사업 전개",
-      "invest_amount_mn": 96742,
-      "ratio_to_revenue_pct": 6.7,
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260930800894"
     },
     {
       "corp_name": "해성산업",
@@ -878,7 +886,7 @@
       "purpose": "제품 생산능력(CAPACITY) 증대 및 R D역량 확대",
       "invest_amount_mn": 97182,
       "ratio_to_revenue_pct": 26.1,
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110900420"
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130901213"
     },
     {
       "corp_name": "LX홀딩스",
@@ -1167,6 +1175,14 @@
       "invest_amount_mn": 17500,
       "ratio_to_revenue_pct": 15.0,
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123900423"
+    },
+    {
+      "corp_name": "영광와이케이엠씨",
+      "id": "00960234__20261130900583",
+      "purpose": "생산능력 확대 및 생산시설 확충을 통한 사업 경쟁력 강화",
+      "invest_amount_mn": 6607,
+      "ratio_to_revenue_pct": null,
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130900583"
     }
   ],
   "2026-10": [
@@ -1209,6 +1225,14 @@
       "invest_amount_mn": 2000,
       "ratio_to_revenue_pct": 0.1,
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260430800967"
+    },
+    {
+      "corp_name": "이비테크",
+      "id": "01116344__orphan__20260609600485",
+      "purpose": "추후 증설 필요에 따른 사전 부지 확보",
+      "invest_amount_mn": 4591,
+      "ratio_to_revenue_pct": null,
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260930601192"
     }
   ],
   "2032-12": [
@@ -1975,6 +1999,14 @@
       "invest_amount_mn": 91000,
       "ratio_to_revenue_pct": 45.8,
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260810900235"
+    },
+    {
+      "corp_name": "에어레인",
+      "id": "01663116__20261203900277",
+      "purpose": "이오노머 리사이클 사업을 위한 공장 신축",
+      "invest_amount_mn": 10000,
+      "ratio_to_revenue_pct": 35.6,
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203900277"
     }
   ],
   "2028-05": [
