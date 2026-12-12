@@ -219,14 +219,6 @@
       "invest_amount_mn": 80200,
       "ratio_to_revenue_pct": 5.8,
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260930800883"
-    },
-    {
-      "corp_name": "하나제약",
-      "id": "00248974__orphan__20261016800681",
-      "purpose": "생산능력 증대를 통한 국내외 시장의 수요 대응 및 수출 경쟁력 강화",
-      "invest_amount_mn": 56760,
-      "ratio_to_revenue_pct": 23.7,
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261016800681"
     }
   ],
   "2025-12": [
@@ -740,7 +732,15 @@
       "purpose": "종속회사 신규 사업 목적에 따른 생산시설 확보",
       "invest_amount_mn": 400,
       "ratio_to_revenue_pct": 1.7,
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202900542"
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900841"
+    },
+    {
+      "corp_name": "케이피항공산업",
+      "id": "01101254__20261210900121",
+      "purpose": "방산사업 확대에 따른 생산시설 및 인프라 확충과 방산 생산시설 통합을 통한 생산 효율성 제고",
+      "invest_amount_mn": 7870,
+      "ratio_to_revenue_pct": 14.6,
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210900121"
     }
   ],
   "2025-08": [
@@ -987,6 +987,14 @@
       "invest_amount_mn": 12500,
       "ratio_to_revenue_pct": 16.6,
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318900349"
+    },
+    {
+      "corp_name": "뉴프렉스",
+      "id": "00493510__20261211900912",
+      "purpose": "신공장 건설을 위한 부지 확보",
+      "invest_amount_mn": 8121,
+      "ratio_to_revenue_pct": 5.3,
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211900912"
     }
   ],
   "2027-03": [
@@ -1143,6 +1151,14 @@
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260630801610"
     },
     {
+      "corp_name": "하나제약",
+      "id": "00248974__orphan__20261016800681",
+      "purpose": "생산능력 증대를 통한 국내외 시장의 수요 대응 및 수출 경쟁력 강화",
+      "invest_amount_mn": 56760,
+      "ratio_to_revenue_pct": 23.7,
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800618"
+    },
+    {
       "corp_name": "제닉스로보틱스",
       "id": "01293485__20261111900530",
       "purpose": "생산능력 확대 및 생산시설 확충을 통한 사업 경쟁력 강화",
@@ -1225,14 +1241,6 @@
       "invest_amount_mn": 2000,
       "ratio_to_revenue_pct": 0.1,
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260430800967"
-    },
-    {
-      "corp_name": "이비테크",
-      "id": "01116344__orphan__20260609600485",
-      "purpose": "추후 증설 필요에 따른 사전 부지 확보",
-      "invest_amount_mn": 4591,
-      "ratio_to_revenue_pct": null,
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260930601192"
     }
   ],
   "2032-12": [
