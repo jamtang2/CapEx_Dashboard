@@ -69,14 +69,6 @@
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250812800274"
     },
     {
-      "corp_name": "진양폴리우레탄",
-      "id": "00160375__20250826800354",
-      "purpose": "생산기반시설 확장을 통한 생산능력 확대 및 신사업 추진 동력 확보",
-      "invest_amount_mn": 61600,
-      "ratio_to_revenue_pct": 114.0,
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250826800354"
-    },
-    {
       "corp_name": "엔바이오니아",
       "id": "00964595__orphan__20250924900275",
       "purpose": "메타아라미드 페이퍼생산을 위한 양산라인의 헤드박스 및 와이어 파트, 프레스파트의 설비 제작",
@@ -319,6 +311,14 @@
       "invest_amount_mn": 27592,
       "ratio_to_revenue_pct": 49.1,
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250704600516"
+    },
+    {
+      "corp_name": "진양폴리우레탄",
+      "id": "00160375__20250826800354",
+      "purpose": "생산기반시설 확장을 통한 생산능력 확대 및 신사업 추진 동력 확보",
+      "invest_amount_mn": 61600,
+      "ratio_to_revenue_pct": 132.1,
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800404"
     },
     {
       "corp_name": "파인엠텍",
@@ -995,6 +995,22 @@
       "invest_amount_mn": 8121,
       "ratio_to_revenue_pct": 5.3,
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211900912"
+    },
+    {
+      "corp_name": "LG이노텍",
+      "id": "00105961__20261215801538",
+      "purpose": "서버·네트워크용 고성능 FC-BGA 글로벌 생산거점 구축",
+      "invest_amount_mn": 1219400,
+      "ratio_to_revenue_pct": 5.6,
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801538"
+    },
+    {
+      "corp_name": "LG이노텍",
+      "id": "00105961__20261215801504",
+      "purpose": "서버·네트워크용 고성능 FC-BGA 생산능력 확대",
+      "invest_amount_mn": 1049200,
+      "ratio_to_revenue_pct": 4.8,
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801504"
     }
   ],
   "2027-03": [
@@ -1241,6 +1257,14 @@
       "invest_amount_mn": 2000,
       "ratio_to_revenue_pct": 0.1,
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260430800967"
+    },
+    {
+      "corp_name": "이비테크",
+      "id": "01116344__orphan__20260609600485",
+      "purpose": "추후 증설 필요에 따른 사전 부지 확보",
+      "invest_amount_mn": 4591,
+      "ratio_to_revenue_pct": null,
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260930601192"
     }
   ],
   "2032-12": [
@@ -1357,6 +1381,22 @@
       "invest_amount_mn": 615000,
       "ratio_to_revenue_pct": 57.7,
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261022800677"
+    },
+    {
+      "corp_name": "대덕",
+      "id": "00109189__20261218800710",
+      "purpose": "반도체 시장수요 증가에 대응하기 위한 생산 설비 및 부대 시설 투자",
+      "invest_amount_mn": 504000,
+      "ratio_to_revenue_pct": 36.4,
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800710"
+    },
+    {
+      "corp_name": "대덕전자",
+      "id": "01478712__20261218800679",
+      "purpose": "반도체 시장수요 증가에 대응하기 위한 생산 설비 및 부대 시설 투자",
+      "invest_amount_mn": 504000,
+      "ratio_to_revenue_pct": 47.3,
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800679"
     }
   ],
   "2026-02": [
@@ -1383,6 +1423,14 @@
       "invest_amount_mn": 41728,
       "ratio_to_revenue_pct": 23.7,
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20251226900325"
+    },
+    {
+      "corp_name": "에이펙스인텍",
+      "id": "00832700__orphan__20260202601274",
+      "purpose": "신규사업 및 기존사업 증설을 위한 공장 신축",
+      "invest_amount_mn": 6743,
+      "ratio_to_revenue_pct": null,
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260202601274"
     }
   ],
   "2025-11": [
@@ -2015,6 +2063,14 @@
       "invest_amount_mn": 10000,
       "ratio_to_revenue_pct": 35.6,
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203900277"
+    },
+    {
+      "corp_name": "한선엔지니어링",
+      "id": "00958451__20261218900806",
+      "purpose": "모듈사업부 전용 공간 확보 및 추가 클린룸 증설",
+      "invest_amount_mn": 15000,
+      "ratio_to_revenue_pct": 23.7,
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900806"
     }
   ],
   "2028-05": [
@@ -2115,6 +2171,26 @@
       "invest_amount_mn": 3504,
       "ratio_to_revenue_pct": 1.2,
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124900697"
+    }
+  ],
+  "2029-06": [
+    {
+      "corp_name": "HD현대일렉트릭",
+      "id": "01205851__20261215801543",
+      "purpose": "글로벌 전력 인프라 투자 확대 및 신규 전력 수요 증가에 대응하기 위한 전력변압기 생산능력 확충",
+      "invest_amount_mn": 265500,
+      "ratio_to_revenue_pct": 6.5,
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801543"
+    }
+  ],
+  "2029-03": [
+    {
+      "corp_name": "HD현대일렉트릭",
+      "id": "01205851__20261215801540",
+      "purpose": "글로벌 발전설비 수요 확대에 대응하기 위한 대형 발전기 생산능력 확충",
+      "invest_amount_mn": 214700,
+      "ratio_to_revenue_pct": 5.3,
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801540"
     }
   ]
 }
