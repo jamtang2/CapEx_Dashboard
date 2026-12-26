@@ -41,14 +41,6 @@
       "invest_amount_mn": 11947,
       "ratio_to_revenue_pct": 4.7,
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250703900570"
-    },
-    {
-      "corp_name": "바이오텐",
-      "id": "01352575__orphan__20250717600043",
-      "purpose": "기존 공장 매각에 따른 생산시설 확보",
-      "invest_amount_mn": 1117,
-      "ratio_to_revenue_pct": null,
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250717600043"
     }
   ],
   "2026-12": [
@@ -149,22 +141,6 @@
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260120800431"
     },
     {
-      "corp_name": "종근당홀딩스",
-      "id": "00149354__orphan__20260202800837",
-      "purpose": "ADC CDMO 사업을 위한 GMP 생산시설 구축",
-      "invest_amount_mn": 85460,
-      "ratio_to_revenue_pct": 8.9,
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260202800837"
-    },
-    {
-      "corp_name": "경보제약",
-      "id": "00101664__orphan__20260202800827",
-      "purpose": "ADC CDMO 사업을 위한 GMP 생산시설 구축",
-      "invest_amount_mn": 85460,
-      "ratio_to_revenue_pct": 32.4,
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260202800827"
-    },
-    {
       "corp_name": "바이오다인",
       "id": "01117413__orphan__20260303900855",
       "purpose": "Earlypap 브러시 출시에 따른 대량 생산 체제를 구축하기 위하여 베트남 해외법인 및 생산 공장을 설립하기 위함",
@@ -203,14 +179,6 @@
       "invest_amount_mn": 6500,
       "ratio_to_revenue_pct": 16.1,
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260730900827"
-    },
-    {
-      "corp_name": "한화엔진",
-      "id": "00361008__orphan__20260930800883",
-      "purpose": "중장기 생산능력 확보",
-      "invest_amount_mn": 80200,
-      "ratio_to_revenue_pct": 5.8,
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260930800883"
     }
   ],
   "2025-12": [
@@ -730,9 +698,9 @@
       "corp_name": "엑시온그룹",
       "id": "00426068__20261119900668",
       "purpose": "종속회사 신규 사업 목적에 따른 생산시설 확보",
-      "invest_amount_mn": 400,
-      "ratio_to_revenue_pct": 1.7,
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900841"
+      "invest_amount_mn": 3600,
+      "ratio_to_revenue_pct": 15.0,
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900904"
     },
     {
       "corp_name": "케이피항공산업",
@@ -813,6 +781,14 @@
       "invest_amount_mn": 253800,
       "ratio_to_revenue_pct": 5.2,
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250730800037"
+    },
+    {
+      "corp_name": "한화엔진",
+      "id": "00361008__orphan__20260930800883",
+      "purpose": "중장기 생산능력 확보",
+      "invest_amount_mn": 71877,
+      "ratio_to_revenue_pct": 5.2,
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800452"
     },
     {
       "corp_name": "제이에스링크",
@@ -1135,6 +1111,22 @@
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126900502"
     },
     {
+      "corp_name": "종근당홀딩스",
+      "id": "00149354__orphan__20260202800837",
+      "purpose": "ADC CDMO 사업을 위한 GMP 생산시설 구축",
+      "invest_amount_mn": 96000,
+      "ratio_to_revenue_pct": 10.0,
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800470"
+    },
+    {
+      "corp_name": "경보제약",
+      "id": "00101664__orphan__20260202800827",
+      "purpose": "ADC CDMO 사업을 위한 GMP 생산시설 구축",
+      "invest_amount_mn": 96000,
+      "ratio_to_revenue_pct": 36.3,
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800457"
+    },
+    {
       "corp_name": "태광산업",
       "id": "00153393__orphan__20260520800534",
       "purpose": "청화소다 증설을 통한 사업경쟁력 강화",
@@ -1215,6 +1207,14 @@
       "invest_amount_mn": 6607,
       "ratio_to_revenue_pct": null,
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130900583"
+    },
+    {
+      "corp_name": "SK오션플랜트",
+      "id": "00480367__orphan__20261223800536",
+      "purpose": "해상풍력 시장 성장에 따른 해상풍력 발전 설비 부유식 하부구조물 전문 생산설비 구축",
+      "invest_amount_mn": 1152952,
+      "ratio_to_revenue_pct": 119.4,
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800536"
     }
   ],
   "2026-10": [
@@ -1579,6 +1579,14 @@
       "invest_amount_mn": 40300,
       "ratio_to_revenue_pct": 19.5,
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113901075"
+    },
+    {
+      "corp_name": "에코프로비엠",
+      "id": "01160363__orphan__20261222900943",
+      "purpose": "- 하이니켈 NCM 양극활물질 생산능력 확대 - 신규제품 NCMX 생산시설 구축 - 단결정 양극활물질 양산라인 확대",
+      "invest_amount_mn": 473200,
+      "ratio_to_revenue_pct": 18.7,
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900943"
     }
   ],
   "2028-09": [
@@ -1741,14 +1749,6 @@
       "invest_amount_mn": 77000,
       "ratio_to_revenue_pct": 0.4,
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260917800509"
-    },
-    {
-      "corp_name": "뉴보텍",
-      "id": "00351375__orphan__20260917900322",
-      "purpose": "제설제사업부의 물류 수요 증가에 대응하고, 장기적인 사업운영 효율성을 제고하기 위함 제설제사업부 공장증설 및 이전 철회",
-      "invest_amount_mn": 1536,
-      "ratio_to_revenue_pct": 3.5,
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260917900322"
     }
   ],
   "2026-05": [
